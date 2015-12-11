@@ -16,3 +16,7 @@ some of these may be hard to calculate, those we leave out.
 * number of up days
 * number of days volume increased from prior day
 * number of up days with volume increase
+
+to start we can calculate the 50, 20 and 200 dmas and add to the data frame. then we can simple compare values for
+the end of quarters. we can calculate other indicators such as force index, roc, momentum and ema and add them to the 
+data frame. We can try coming up with some indicators based on these.
