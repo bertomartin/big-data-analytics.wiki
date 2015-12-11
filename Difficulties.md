@@ -1,3 +1,3 @@
 Describe difficulties in retrieving data & munging data & generating features. e.g fiscal year endings are different for different companies. deciding on the right features, etc...
 
-e.g google's fiscal 1st quarter ends in march, while adbe ends in May! this is because each of them have a different fiscal year.
+e.g google's fiscal 1st quarter ends in march, while adbe ends in May! this is because each of them have a different fiscal year. So aggregating adbe's prices based on march would not work and result in incorrect results.
