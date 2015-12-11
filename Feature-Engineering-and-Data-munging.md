@@ -18,5 +18,5 @@ some of these may be hard to calculate, those we leave out.
 * number of up days with volume increase
 
 to start we can calculate the 50, 20 and 200 dmas and add to the data frame. then we can simple compare values for
-the end of quarters. we can calculate other indicators such as force index, roc, momentum and ema and add them to the 
+the end of quarters. we can calculate other indicators such as force index, roc(http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:rate_of_change_roc_and_momentum), obv(http://stockcharts.com/school/doku.php?st=obv&id=chart_school:technical_indicators:on_balance_volume_obv) and ema and add them to the 
 data frame. We can try coming up with some indicators based on these.
